@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Caixa eletrônico</h3>
+<p>Saldo: <span id="s">0</span></p>
+<input id="v" type="number" placeholder="Valor">
+<button onclick="d()">Depósito</button>
+<button onclick="sa()">Saque</button>
+<p id="msg"></p>
+<script>
+let saldo=0;
+function d(){saldo+=+v.value;s.innerText=saldo;msg.innerText='Depositado '+v.value;}
+function sa(){if(+v.value<=saldo)
+{saldo-=+v.value;s.innerText=saldo;msg.innerText='Sacado '+v.value;}
+else{msg.innerText='Saldo insuficiente';}}
+</script>
+</body>
+</html>
